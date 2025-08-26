@@ -1,0 +1,49 @@
+# Build directories
+build/
+build_demo/
+build_final/
+build_full/
+*.build/
+
+# Keep the working release
+!build_new/
+build_new/*
+!build_new/Release/
+
+# Visual Studio files
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.vcxproj.filters
+.vs/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+
+# Compiled binaries (keep Release folder for distribution)
+*.exe
+*.dll
+!build_new/Release/*.exe
+!build_new/Release/*.dll
+
+# vcpkg (too large for git)
+vcpkg/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
