@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeon Pixels - Retro RPG</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            font-family: 'Courier New', monospace;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .title {
+            font-size: 2.5em;
+            color: #f39c12;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2em;
+            color: #ecf0f1;
+            margin-bottom: 20px;
+        }
+        
+        .game-container {
+            background: rgba(0,0,0,0.8);
+            border: 3px solid #f39c12;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 20px rgba(243, 156, 18, 0.5);
+        }
+        
+        #gameCanvas {
+            background: #000;
+            border: 2px solid #34495e;
+            display: block;
+        }
+        
+        .controls {
+            margin-top: 20px;
+            text-align: center;
+            background: rgba(52, 73, 94, 0.8);
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .controls h3 {
+            color: #f39c12;
+            margin-top: 0;
+        }
+        
+        .control-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .hud {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+            padding: 10px;
+            background: rgba(44, 62, 80, 0.9);
+            border-radius: 5px;
+        }
+        
+        .hud-item {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        
+        .health { color: #e74c3c; }
+        .score { color: #f1c40f; }
+        .level { color: #3498db; }
+        
+        .game-status {
+            text-align: center;
+            font-size: 18px;
+            margin: 10px 0;
+            font-weight: bold;
+        }
+        
+        .menu { color: #9b59b6; }
+        .playing { color: #27ae60; }
+        .victory { color: #f1c40f; }
+        .game-over { color: #e74c3c; }
+        
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2em;
+            }
+            
+            #gameCanvas {
+                width: 100%;
+                max-width: 400px;
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1 class="title">🏰 DUNGEON PIXELS 🗡️</h1>
+        <p class="subtitle">Complete Retro RPG - Browser Edition</p>
+    </div>
+    
+    <div class="game-container">
+        <div class="hud">
+            <div class="hud-item health">❤️ Health: <span id="health">100</span>/100</div>
+            <div class="hud-item score">⭐ Score: <span id="score">0</span></div>
+            <div class="hud-item level">🏰 Level: <span id="level">1</span></div>
+        </div>
+        
+        <div class="game-status" id="gameStatus">
+            Press ENTER to start your adventure!
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="controls">
+            <h3>🎮 Game Controls</h3>
+            <div class="control-grid">
+                <div><strong>WASD / Arrow Keys:</strong> Move Knight</div>
+                <div><strong>SPACE:</strong> Sword Attack</div>
+                <div><strong>ENTER:</strong> Start Game</div>
+                <div><strong>ESC:</strong> Main Menu</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="game.js"></script>
+</body>
+</html>

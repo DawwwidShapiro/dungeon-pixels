@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dungeon Pixels - Главная</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 40px;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: white;
+            font-family: 'Courier New', monospace;
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            background: rgba(0,0,0,0.8);
+            border: 3px solid #f39c12;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 0 30px rgba(243, 156, 18, 0.6);
+        }
+        
+        .title {
+            font-size: 3em;
+            color: #f39c12;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            font-size: 1.3em;
+            color: #ecf0f1;
+            margin-bottom: 40px;
+        }
+        
+        .game-button {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            border: none;
+            padding: 20px 40px;
+            font-size: 1.5em;
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(231, 76, 60, 0.4);
+        }
+        
+        .game-button:hover {
+            background: linear-gradient(45deg, #c0392b, #a93226);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(231, 76, 60, 0.6);
+        }
+        
+        .description {
+            margin: 30px 0;
+            line-height: 1.6;
+            font-size: 1.1em;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        
+        .feature {
+            background: rgba(52, 73, 94, 0.8);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #f39c12;
+        }
+        
+        .feature h3 {
+            color: #f39c12;
+            margin-top: 0;
+        }
+        
+        .controls {
+            background: rgba(44, 62, 80, 0.9);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        
+        .controls h3 {
+            color: #3498db;
+            margin-top: 0;
+        }
+        
+        .version-links {
+            margin-top: 30px;
+        }
+        
+        .version-link {
+            background: rgba(52, 152, 219, 0.8);
+            color: white;
+            padding: 15px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 0 10px;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .version-link:hover {
+            background: rgba(41, 128, 185, 1);
+            transform: translateY(-1px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">🏰 DUNGEON PIXELS 🗡️</h1>
+        <p class="subtitle">Complete Retro RPG Game</p>
+        
+        <div class="description">
+            <p>Погрузитесь в захватывающий мир ретро-RPG! Играйте за молодого рыцаря, 
+            спасающего королевство от злого колдуна. Три уникальных уровня, 
+            четыре типа врагов и эпическая финальная битва ждут вас!</p>
+        </div>
+        
+        <a href="web/index.html" class="game-button">
+            🎮 ИГРАТЬ В БРАУЗЕРЕ 🎮
+        </a>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>⚔️ Реальный бой</h3>
+                <p>Сражения мечом в реальном времени с анимацией атак</p>
+            </div>
+            
+            <div class="feature">
+                <h3>🧠 Умный ИИ</h3>
+                <p>4 типа врагов с уникальным поведением и тактикой</p>
+            </div>
+            
+            <div class="feature">
+                <h3>🎨 Ретро-графика</h3>
+                <p>Система умных заместителей - работает без изображений!</p>
+            </div>
+            
+            <div class="feature">
+                <h3>🌍 Любая платформа</h3>
+                <p>PC, Mac, Linux, мобильные - играйте где угодно!</p>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <h3>🎮 Управление</h3>
+            <p><strong>WASD / Стрелки:</strong> Движение рыцаря<br>
+            <strong>Space:</strong> Атака мечом<br>
+            <strong>Enter:</strong> Начать игру<br>
+            <strong>ESC:</strong> Главное меню</p>
+        </div>
+        
+        <div class="version-links">
+            <h3>🔗 Другие версии:</h3>
+            <a href="build_new/Release/DungeonPixels.exe" class="version-link" download>
+                💻 Скачать Windows версию
+            </a>
+            <a href="https://github.com/DawwwidShapiro/dungeon-pixels" class="version-link">
+                📋 Исходный код на GitHub
+            </a>
+        </div>
+        
+        <div style="margin-top: 40px; font-size: 0.9em; color: #7f8c8d;">
+            <p>🎯 Нет загрузок, нет установки - просто играйте!</p>
+            <p>Made with ❤️ for retro gaming enthusiasts</p>
+        </div>
+    </div>
+</body>
+</html>
